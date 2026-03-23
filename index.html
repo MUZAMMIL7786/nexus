@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS | AI-Powered Shopping Revolution | Smart Commerce</title>
+    <link rel="stylesheet" href="ecommerce_styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Dynamic Background with Product Particles -->
+    <div class="bg-particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-wrapper">
+            <div class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">NEXUS</span>
+            </div>
+            
+            <div class="search-box">
+                <input type="text" id="global-search" placeholder="Search 50,000+ products... (Try 'best wireless headphones')" class="search-input">
+                <button class="search-btn">🔍</button>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="favorites-btn">❤️ <span class="count">0</span></button>
+                <button class="cart-btn">🛒 <span class="count">0</span></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section: AI-First -->
+    <section class="hero-ai">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Shopping Powered by <span class="ai-highlight">Artificial Intelligence</span>
+            </h1>
+            <p class="hero-desc">50,000+ products. Instant recommendations. Perfect matches guaranteed.</p>
+            
+            <div class="search-hero">
+                <input type="text" id="hero-search" placeholder="What are you looking for?" class="search-input-hero">
+                <button class="search-btn-hero">Search Now</button>
+            </div>
+
+            <div class="hero-features">
+                <div class="feature">
+                    <span class="feature-icon">⚡</span>
+                    <span class="feature-text">AI Recommendations</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🎯</span>
+                    <span class="feature-text">Smart Search</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">💎</span>
+                    <span class="feature-text">Best Prices</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🚀</span>
+                    <span class="feature-text">Fast Delivery</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="floating-product">
+                <div class="product-preview">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23FF6B6B' width='100' height='100'/%3E%3Ctext x='50' y='50' text-anchor='middle' dy='.3em' fill='white' font-size='30'%3E📱%3C/text%3E%3C/svg%3E" alt="Featured Product">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Recommendation Engine Display -->
+    <section class="ai-recommendations">
+        <div class="section-header">
+            <h2>AI-Powered For You</h2>
+            <p>Recommendations based on browsing behavior & preferences</p>
+        </div>
+
+        <div class="rec-container">
+            <div class="rec-label">🤖 Machine Learning Recommendations</div>
+            <div class="products-grid-ai" id="ai-recommendations">
+                <!-- Products will be injected here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories with Product Count -->
+    <section class="categories-section">
+        <div class="section-header">
+            <h2>Shop by Category</h2>
+            <p>Browse our 50,000+ products across 25+ categories</p>
+        </div>
+
+        <div class="categories-grid">
+            <!-- Electronics -->
+            <div class="category-card" data-category="electronics">
+                <div class="category-icon">📱</div>
+                <h3>Electronics</h3>
+                <p class="product-count">8,420 products</p>
+                <div class="category-subcats">
+                    <span class="subcat">Phones</span>
+                    <span class="subcat">Laptops</span>
+                    <span class="subcat">Headphones</span>
+                </div>
+            </div>
+
+            <!-- Fashion -->
+            <div class="category-card" data-category="fashion">
+                <div class="category-icon">👕</div>
+                <h3>Fashion</h3>
+                <p class="product-count">12,340 products</p>
+                <div class="category-subcats">
+                    <span class="subcat">Men</span>
+                    <span class="subcat">Women</span>
+                    <span class="subcat">Kids</span>
+                </div>
+            </div>
+
+            <!-- Home & Kitchen -->
+            <div class="category-card" data-category="home">
+                <div class="category-icon">🏠</div>
+                <h3>Home & Kitchen</h3>
+                <p class="product-count">6,890 products</p>
+                <div class="category-subcats">
+                    <span class="subcat">Furniture</span>
+                    <span class="subcat">Cookware</span>
+                    <span class="subcat">Decor</span>
+                </div>
+            </div>
+
+            <!-- Beauty -->
+            <div class="category-card" data-category="beauty">
+                <div class="category-icon">💄</div>
+                <h3>Beauty & Care</h3>
+                <p class="product-count">4,230 products</p>
+                <div class="category-subcats">
+                    <span class="subcat">Skincare</span>
+                    <span class="subcat">Makeup</span>
+                    <span class="subcat">Hair</span>
+                </div>
+            </div>
+
+            <!-- Sports -->
+            <div class="category-card" data-category="sports">
+                <div class="category-icon">⚽</div>
+                <h3>Sports & Fitness</h3>
+                <p class="product-count">5,120 products</p>
+                <div class="category-subcats">
+                    <span class="subcat">Equipment</span>
+                    <span class="subcat">Apparel</span>
+                    <span class="subcat">Accessories</span>
+                </div>
+            </div>
+
+            <!-- Books -->
+            <div class="category-card" data-category="books">
+                <div class="category-icon">📚</div>
+                <h3>Books & Media</h3>
+                <p class="product-count">8,760 products</p>
+                <div class="category-subcats">
+                    <span class="subcat">Fiction</span>
+                    <span class="subcat">Non-Fiction</span>
+                    <span class="subcat">eBooks</span>
+                </div>
+            </div>
+
+            <!-- Toys & Games -->
+            <div class="category-card" data-category="toys">
+                <div class="category-icon">🎮</div>
+                <h3>Toys & Games</h3>
+                <p class="product-count">3,450 products</p>
+                <div class="category-subcats">
+                    <span class="subcat">Gaming</span>
+                    <span class="subcat">Puzzles</span>
+                    <span class="subcat">Action Figures</span>
+                </div>
+            </div>
+
+            <!-- Automotive -->
+            <div class="category-card" data-category="automotive">
+                <div class="category-icon">🚗</div>
+                <h3>Automotive</h3>
+                <p class="product-count">4,890 products</p>
+                <div class="category-subcats">
+                    <span class="subcat">Parts</span>
+                    <span class="subcat">Accessories</span>
+                    <span class="subcat">Tools</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advanced Filters & Search Results -->
+    <section class="search-results-section" id="search-results-section" style="display: none;">
+        <div class="filters-container">
+            <div class="filter-sidebar">
+                <h3>Filters</h3>
+                
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <div class="price-range">
+                        <input type="range" id="price-min" min="0" max="100000" value="0" class="price-slider">
+                        <input type="range" id="price-max" min="0" max="100000" value="100000" class="price-slider">
+                        <div class="price-display">₹<span id="min-val">0</span> - ₹<span id="max-val">100000</span></div>
+                    </div>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Rating</h4>
+                    <label><input type="checkbox" value="5"> 5 ⭐ (100+)</label>
+                    <label><input type="checkbox" value="4"> 4+ ⭐ (500+)</label>
+                    <label><input type="checkbox" value="3"> 3+ ⭐ (1000+)</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Availability</h4>
+                    <label><input type="checkbox" checked> In Stock</label>
+                    <label><input type="checkbox"> Upcoming</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Discount</h4>
+                    <label><input type="checkbox"> 10%+ Off</label>
+                    <label><input type="checkbox"> 25%+ Off</label>
+                    <label><input type="checkbox"> 50%+ Off</label>
+                </div>
+
+                <button class="filter-apply">Apply Filters</button>
+                <button class="filter-reset">Reset All</button>
+            </div>
+
+            <div class="results-container">
+                <div class="results-header">
+                    <div class="results-info">
+                        <span id="result-count">0</span> products found
+                    </div>
+                    <div class="sort-options">
+                        <select id="sort-by" class="sort-select">
+                            <option value="relevance">Most Relevant</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="rating">Highest Rated</option>
+                            <option value="newest">Newest First</option>
+                            <option value="bestseller">Best Sellers</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="products-grid" id="search-results">
+                    <!-- Search results will appear here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending & Flash Sales -->
+    <section class="trending-section">
+        <div class="section-header">
+            <h2>Trending Now</h2>
+            <p>Hot products everyone's buying this week</p>
+        </div>
+
+        <div class="trending-grid" id="trending-products">
+            <!-- Trending products will be injected -->
+        </div>
+    </section>
+
+    <!-- Similar Products (when product viewed) -->
+    <section class="similar-products-section" id="similar-section" style="display: none;">
+        <div class="section-header">
+            <h2>Similar Products You Might Like</h2>
+            <p>Based on your current selection</p>
+        </div>
+
+        <div class="similar-grid" id="similar-products">
+            <!-- Similar products will be injected -->
+        </div>
+    </section>
+
+    <!-- Product Detail Modal -->
+    <div class="modal" id="product-modal" style="display: none;">
+        <div class="modal-content">
+            <button class="modal-close">✕</button>
+            <div class="modal-body">
+                <div class="modal-image">
+                    <img id="modal-product-image" src="" alt="Product">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modal-product-name"></h2>
+                    <div class="modal-rating">
+                        <span id="modal-rating">4.5</span> ⭐ (<span id="modal-reviews">250</span> reviews)
+                    </div>
+                    
+                    <div class="modal-price">
+                        <span class="current-price">₹<span id="modal-current-price">0</span></span>
+                        <span class="original-price">₹<span id="modal-original-price">0</span></span>
+                        <span class="discount">-<span id="modal-discount">0</span>%</span>
+                    </div>
+
+                    <p id="modal-description" class="modal-description"></p>
+
+                    <div class="modal-specs">
+                        <h4>Key Features</h4>
+                        <ul id="modal-specs-list"></ul>
+                    </div>
+
+                    <div class="modal-actions">
+                        <button class="btn-add-to-cart">Add to Cart</button>
+                        <button class="btn-add-to-favorites">Add to Favorites ❤️</button>
+                    </div>
+
+                    <div class="modal-shipping">
+                        <p>✓ Free Shipping on orders above ₹500</p>
+                        <p>✓ 7-day Returns</p>
+                        <p>✓ Genuine Products Guaranteed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Chat Assistant -->
+    <div class="ai-chat-widget">
+        <button class="chat-toggle">💬 AI Assistant</button>
+        <div class="chat-window" id="chat-window" style="display: none;">
+            <div class="chat-header">
+                <h3>NEXUS AI Assistant</h3>
+                <button class="chat-close">✕</button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="message ai-message">
+                    <p>Hi! I'm your AI shopping assistant. Ask me about products, recommendations, or anything else!</p>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Type your question..." class="chat-input">
+                <button class="chat-send">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>NEXUS</h4>
+                <p>AI-Powered Shopping Platform</p>
+                <p>Serving 5M+ customers globally</p>
+            </div>
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">Electronics</a></li>
+                    <li><a href="#">Fashion</a></li>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Sports</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>About</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Terms</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 NEXUS Shopping. All rights reserved. | Powered by AI</p>
+        </div>
+    </footer>
+
+    <script src="ecommerce_script.js"></script>
+</body>
+</html>

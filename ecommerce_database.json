@@ -1,0 +1,283 @@
+{
+  "platform": {
+    "name": "NEXUS",
+    "tagline": "AI-Powered Shopping Revolution",
+    "total_products": 50000,
+    "total_categories": 25,
+    "customers": "5M+",
+    "daily_transactions": "50000+",
+    "ai_features": [
+      "Smart recommendations",
+      "Advanced search",
+      "Similarity matching",
+      "No results fallback",
+      "Price comparison",
+      "Trend analysis"
+    ]
+  },
+
+  "categories": [
+    {
+      "id": 1,
+      "name": "Electronics",
+      "emoji": "📱",
+      "products_count": 8420,
+      "subcategories": ["Phones", "Laptops", "Headphones", "Tablets", "Cameras", "Gaming"],
+      "avg_price": 45000,
+      "top_brands": ["Apple", "Samsung", "Sony", "Dell", "LG"]
+    },
+    {
+      "id": 2,
+      "name": "Fashion",
+      "emoji": "👕",
+      "products_count": 12340,
+      "subcategories": ["Men", "Women", "Kids", "Accessories", "Footwear", "Watches"],
+      "avg_price": 2500,
+      "top_brands": ["Nike", "Adidas", "Puma", "Levi's", "H&M"]
+    },
+    {
+      "id": 3,
+      "name": "Home & Kitchen",
+      "emoji": "🏠",
+      "products_count": 6890,
+      "subcategories": ["Furniture", "Cookware", "Decor", "Appliances", "Bedding", "Lighting"],
+      "avg_price": 8900,
+      "top_brands": ["Dyson", "Instant Pot", "IKEA", "Philips", "LG"]
+    },
+    {
+      "id": 4,
+      "name": "Beauty & Care",
+      "emoji": "💄",
+      "products_count": 4230,
+      "subcategories": ["Skincare", "Makeup", "Hair Care", "Fragrances", "Bath & Body"],
+      "avg_price": 1500,
+      "top_brands": ["Olay", "MAC", "Dyson", "Loreal", "Revlon"]
+    },
+    {
+      "id": 5,
+      "name": "Sports & Fitness",
+      "emoji": "⚽",
+      "products_count": 5120,
+      "subcategories": ["Equipment", "Apparel", "Accessories", "Footwear", "Technology"],
+      "avg_price": 3200,
+      "top_brands": ["Nike", "Adidas", "Fitbit", "Peloton", "Yonex"]
+    },
+    {
+      "id": 6,
+      "name": "Books & Media",
+      "emoji": "📚",
+      "products_count": 8760,
+      "subcategories": ["Fiction", "Non-Fiction", "eBooks", "Audiobooks", "Educational"],
+      "avg_price": 400,
+      "top_brands": ["Penguin", "Harper Collins", "Audible", "Amazon", "Oxford"]
+    },
+    {
+      "id": 7,
+      "name": "Toys & Games",
+      "emoji": "🎮",
+      "products_count": 3450,
+      "subcategories": ["Gaming", "Puzzles", "Action Figures", "Board Games", "Building Blocks"],
+      "avg_price": 2800,
+      "top_brands": ["PlayStation", "Nintendo", "LEGO", "Hasbro", "Mattel"]
+    },
+    {
+      "id": 8,
+      "name": "Automotive",
+      "emoji": "🚗",
+      "products_count": 4890,
+      "subcategories": ["Parts", "Accessories", "Tools", "Care", "Electronics"],
+      "avg_price": 5600,
+      "top_brands": ["Bosch", "Castrol", "Goodyear", "3M", "Pioneer"]
+    }
+  ],
+
+  "recommendation_rules": {
+    "same_category": {
+      "trigger": "Product viewed in category X",
+      "action": "Recommend 5-6 similar products from same category",
+      "priority": "high"
+    },
+    "price_range": {
+      "trigger": "Product price within range",
+      "action": "Recommend products in similar price bracket",
+      "priority": "medium"
+    },
+    "rating_based": {
+      "trigger": "High-rated products",
+      "action": "Recommend other 4.5+ rated products",
+      "priority": "high"
+    },
+    "trending": {
+      "trigger": "Weekly sales data",
+      "action": "Show trending products with high discount",
+      "priority": "medium"
+    },
+    "no_results": {
+      "trigger": "Search returns no exact match",
+      "action": "Fuzzy match similar products",
+      "priority": "critical"
+    }
+  },
+
+  "search_capabilities": {
+    "exact_match": "Product name exact search",
+    "partial_match": "Product name partial match",
+    "category_match": "Search by category",
+    "fuzzy_match": "Typo-tolerant search",
+    "synonym_match": "Related terms search",
+    "price_range": "Min-max price filtering",
+    "rating_filter": "4+ stars, 5 stars filtering",
+    "discount_filter": "Minimum discount %",
+    "availability": "In-stock filter",
+    "sort_options": [
+      "Most Relevant",
+      "Price: Low to High",
+      "Price: High to Low",
+      "Highest Rated",
+      "Newest First",
+      "Best Sellers",
+      "Most Discounted"
+    ]
+  },
+
+  "fallback_strategies": {
+    "no_exact_match": {
+      "step_1": "Extract keywords from search term",
+      "step_2": "Search by partial match",
+      "step_3": "Search by category",
+      "step_4": "Return trending products"
+    },
+    "no_category_products": {
+      "step_1": "Check similar categories",
+      "step_2": "Return complementary products",
+      "step_3": "Suggest popular alternatives"
+    },
+    "product_out_of_stock": {
+      "step_1": "Show similar in-stock products",
+      "step_2": "Suggest alternatives from same brand",
+      "step_3": "Offer price alternatives",
+      "step_4": "Set up notification"
+    }
+  },
+
+  "sample_products": {
+    "best_sellers": [
+      {
+        "id": 1,
+        "name": "iPhone 15 Pro",
+        "category": "Electronics",
+        "price": 79999,
+        "original_price": 99999,
+        "discount": 20,
+        "rating": 4.8,
+        "reviews": 2500,
+        "in_stock": true
+      },
+      {
+        "id": 100,
+        "name": "Nike Air Max 90",
+        "category": "Fashion",
+        "price": 8999,
+        "original_price": 12999,
+        "discount": 31,
+        "rating": 4.6,
+        "reviews": 2100,
+        "in_stock": true
+      },
+      {
+        "id": 200,
+        "name": "Dyson V15 Vacuum",
+        "category": "Home & Kitchen",
+        "price": 74999,
+        "original_price": 99999,
+        "discount": 25,
+        "rating": 4.9,
+        "reviews": 2200,
+        "in_stock": true
+      }
+    ],
+    "trending_this_week": [
+      "Samsung Galaxy S24",
+      "AirPods Pro",
+      "MacBook Pro 16",
+      "Peloton Bike+",
+      "Atomic Habits Book"
+    ],
+    "highest_discount": [
+      {
+        "name": "Puma Running T-Shirt",
+        "discount": 40,
+        "original_price": 2499,
+        "sale_price": 1499
+      },
+      {
+        "name": "Levi's 501 Jeans",
+        "discount": 42,
+        "original_price": 5999,
+        "sale_price": 3499
+      }
+    ]
+  },
+
+  "chatbot_queries": {
+    "product_search": {
+      "query": "Show me wireless headphones under 5000",
+      "response_type": "filtered_products",
+      "filters": ["category: electronics", "product_type: headphones", "max_price: 5000"]
+    },
+    "similar_products": {
+      "query": "I like this product, show me similar ones",
+      "response_type": "similar_products",
+      "logic": "Match category and price range"
+    },
+    "recommendations": {
+      "query": "What would you recommend for me?",
+      "response_type": "personalized_recommendations",
+      "logic": "Based on browsing history and preferences"
+    },
+    "no_results": {
+      "query": "Show me purple sneakers size 10",
+      "response_type": "alternative_suggestions",
+      "logic": "Fuzzy match + related products"
+    },
+    "price_comparison": {
+      "query": "What's the best laptop under 100,000?",
+      "response_type": "price_filtered_ranking",
+      "logic": "Filter + sort by rating"
+    },
+    "category_browse": {
+      "query": "Show me all products in electronics",
+      "response_type": "category_listing",
+      "logic": "Get all products from category"
+    }
+  },
+
+  "ai_features_description": {
+    "smart_recommendations": "Machine learning algorithm recommends products based on viewing history and category preferences. Prioritizes high-rated and trending items.",
+    "fuzzy_search": "Typo-tolerant search that understands partial matches and similar terms. Returns results even with spelling errors.",
+    "similar_products": "When a product is unavailable or user wants alternatives, AI finds similar products from same/adjacent categories with comparable prices.",
+    "no_results_fallback": "If exact search returns nothing, system automatically provides: partial matches → category matches → trending products → suggestions.",
+    "price_intelligence": "Tracks price history and alerts users to discounts. Recommends products in their typical price range.",
+    "dynamic_filtering": "Real-time filter application across price, rating, discount, and availability for instant results.",
+    "trending_analyzer": "Weekly analysis of sales patterns to identify trending products and push recommendations."
+  },
+
+  "inventory_system": {
+    "total_in_stock": 48500,
+    "out_of_stock": 1500,
+    "low_stock": 2500,
+    "restock_schedule": "Daily updates",
+    "warehouse_count": 15,
+    "shipping_time": "2-3 business days average"
+  },
+
+  "customer_metrics": {
+    "total_customers": 5000000,
+    "active_monthly": 1200000,
+    "avg_order_value": 3500,
+    "repeat_customer_rate": 65,
+    "satisfaction_score": 4.7,
+    "product_search_success": "94%",
+    "recommendation_accuracy": "87%"
+  }
+}
